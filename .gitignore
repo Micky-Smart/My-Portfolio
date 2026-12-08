@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Netlify state
+.netlify/
+
 # Build output
 dist/
 dist-ssr/
